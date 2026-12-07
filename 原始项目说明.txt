@@ -1,0 +1,16 @@
+本文件原先记录旧固件的资料采集与待办，现按当前交付范围更新。
+
+Wiki 可编辑源码：source/
+发布文件：site/
+当前固件依据：NaiFirmware，基础版本 2.4.2、ESP-IDF v5.5.5。
+固件与 server 公开仓库：https://github.com/cccatnipent/NaiLongFirmware
+公开版固件目录：nailong-firmware/；配套服务端：xiaozhi-esp32-server/。
+当前 IDE 教学：Catnip Forge v2.0.0，source/docs/09-ide/。
+固件内容核对：source/my-board.md。
+素材与第三方资料出处：source/sources.md 及对应页面图注。
+
+公开仓库、下载地址和实机验证范围以 source/docs/01-intro/03-status.md、
+source/docs/08-download/ 和正式交付记录为准。
+
+网站发布仍按最新交接：构建 source/，同步 site/，审查后一起提交、推送。
+不要沿用旧服务器部署说明；具体操作见 README.md 和本次交接包。
