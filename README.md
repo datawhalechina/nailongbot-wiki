@@ -169,7 +169,7 @@ nailongbot-wiki/
 └── site/                      # 当前发布的静态网站文件
 ```
 
-线上网站由 Cloudflare Workers 托管，并关联本仓库。修改 `source/` 后，请先构建并检查结果，再将 `source/build/` 中的内容同步到 `site/`，随源码一起提交，保持阅读站与课程正文一致。`node_modules/` 和 `source/build/` 不需要提交。
+线上网站由 Cloudflare Workers 托管。仓库迁移后，须在 Cloudflare 控制台核对 Worker 的 Git 仓库连接是否已切到本仓库；未切换前，推送此仓库不会更新线上网站。修改 `source/` 后，请先构建并检查结果，再将 `source/build/` 中的内容同步到 `site/`，随源码一起提交，保持阅读站与课程正文一致。`node_modules/` 和 `source/build/` 不需要提交。
 
 ## 🤝 如何贡献
 
